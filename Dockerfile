@@ -13,7 +13,7 @@ RUN apk add --no-cache wget unzip && \
     chmod +x crowdin && \
     mv ${CROWDIN_VERSION}/crowdin-cli.jar .
 
-FROM ibm-semeru-runtimes:open-17-jre-jammy@sha256:a650f70e9c752f2d77bf39c094b1dbd170db33dfd018f4e0a20dd3c3868edace
+FROM ibm-semeru-runtimes:open-17-jre-jammy@sha256:6f8c5dc06b95f5916ec959d78569d4e55c91c2e9742bf996e7d14b8fd8c9aa95
 
 WORKDIR /usr/crowdin-project
 
